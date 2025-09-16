@@ -1,0 +1,20 @@
+body {
+    margin: 0px; /*area outside of the border*/
+
+}
+
+.box {
+    border: 5px solid;
+    font-size: 5em;
+    width: 250px;
+    height: 250px;
+}
+#box1 {
+    background-color: rgb(162, 43, 43);
+    margin: 50px; /*top right bottom left*/
+    margin-left: auto;
+}
+#box2 {
+    background-color: rgb(61, 190, 210);
+    margin: auto;
+}
